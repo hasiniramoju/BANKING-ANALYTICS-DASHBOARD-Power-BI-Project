@@ -23,3 +23,6 @@ Enhances decision-making with accurate KPIs.
 Improves customer retention by identifying churn risks.
 Optimizes loan and transaction management.
 Strengthens compliance and transparency through clear reporting.
+
+Project link
+[https://github.com/hasiniramoju/BANKING-ANALYTICS-DASHBOARD-Power-BI-Project.git]
